@@ -1,5 +1,5 @@
 {
-    "image": "temporalio/gitpod-edu:1.7",
+    "image": "temporalio/gitpod-edu:1.10",
     "customizations": {
         "vscode": {
             "settings": {
